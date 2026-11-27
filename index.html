@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPARK PHYSICS 3.0 — Belajar Fisika Kelas XI</title>
+  <meta name="description" content="SPARK PHYSICS — media pembelajaran Fisika Kelas XI dengan materi, simulasi interaktif, video, dan latihan soal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(','\\)'], ['$', '$']], displayMath: [['\\[','\\]'], ['$$','$$']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home">
+      <span class="brand-mark">S</span>
+      <span><b>SPARK</b><small>PHYSICS</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <button class="nav-btn active" data-page="home">Beranda</button>
+      <button class="nav-btn" data-page="guide">Petunjuk</button>
+      <button class="nav-btn" data-page="materials">Materi</button>
+      <button class="nav-btn" data-page="simulation">Simulasi</button>
+      <button class="nav-btn" data-page="videos">Video</button>
+      <button class="nav-btn" data-page="practice">Latihan</button>
+      <button class="nav-btn" data-page="mentoring">Pendampingan</button>
+    <button class="nav-btn" data-page="store">Store</button><button class="nav-btn" data-page="tutoring">Academy</button><button class="nav-btn" data-page="cart">Keranjang <span id="shopCount">0</span></button><button class="nav-btn" data-page="account">Akun & Dashboard</button></nav>
+
+    <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+  </header>
+
+  <div class="demo-banner">PROTOTIPE INTERAKTIF • Data contoh lokal • Tidak menerima pembayaran atau data pribadi nyata</div><main class="book">
+    <!-- BERANDA -->
+    <section class="page active" id="page-home">
+      <div class="page-scroll">
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">MEDIA PEMBELAJARAN FISIKA KELAS XI</span>
+            <h1>Belajar Fisika<br><em>lebih hidup.</em></h1>
+            <p>SPARK PHYSICS menggabungkan materi lengkap, ilustrasi, simulasi interaktif, video pembelajaran, latihan soal, dan pendampingan dalam satu ruang belajar.</p>
+            <div class="hero-actions">
+              <button class="primary-btn" data-page="materials">Mulai Belajar →</button>
+              <button class="ghost-btn" data-page="simulation">Coba Simulasi</button>
+            </div>
+            <div class="mini-stats">
+              <div><b>7</b><span>Bab utama</span></div>
+              <div><b>105</b><span>Latihan soal</span></div>
+              <div><b>10</b><span>Video belajar</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="orbit orbit-a"></div>
+            <div class="orbit orbit-b"></div>
+            <div class="physics-card card-vector">
+              <svg viewBox="0 0 180 120" role="img" aria-label="Ilustrasi vektor">
+                <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z"/></marker></defs>
+                <line x1="28" y1="94" x2="155" y2="30" stroke="currentColor" stroke-width="5" marker-end="url(#a1)"/>
+                <line x1="28" y1="94" x2="155" y2="94" stroke="currentColor" opacity=".22"/>
+                <line x1="155" y1="94" x2="155" y2="30" stroke="currentColor" opacity=".22"/>
+                <text x="92" y="55" font-size="12" fill="currentColor">A</text>
+              </svg>
+              <b>VEKTOR</b><small>arah & besar</small>
+            </div>
+
+            <div class="physics-card card-wave">
+              <svg viewBox="0 0 190 110" role="img" aria-label="Ilustrasi gelombang">
+                <path d="M0 55 C20 5 40 5 60 55 S100 105 120 55 S160 5 190 55" fill="none" stroke="currentColor" stroke-width="5"/>
+                <line x1="10" y1="88" x2="175" y2="88" stroke="currentColor" opacity=".2"/>
+              </svg>
+              <b>GELOMBANG</b><small>amplitudo & frekuensi</small>
+            </div>
+
+            <div class="physics-card card-energy">
+              <svg viewBox="0 0 170 120" role="img" aria-label="Ilustrasi energi">
+                <circle cx="84" cy="57" r="28" fill="none" stroke="currentColor" stroke-width="5"/>
+                <path d="M84 29 L84 10 M84 85 L84 104 M56 57 L37 57 M112 57 L131 57" stroke="currentColor" stroke-width="4"/>
+                <path d="M67 57 L79 69 L103 43" fill="none" stroke="currentColor" stroke-width="5"/>
+              </svg>
+              <b>ENERGI</b><small>usaha & perubahan</small>
+            </div>
+
+            <div class="physics-card card-fluid">
+              <svg viewBox="0 0 180 110" role="img" aria-label="Ilustrasi fluida">
+                <path d="M0 52 Q45 40 90 52 T180 52 V110 H0Z" fill="currentColor" opacity=".12"/>
+                <path d="M0 52 Q45 40 90 52 T180 52" fill="none" stroke="currentColor" stroke-width="4"/>
+                <rect x="72" y="34" width="35" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="4"/>
+                <path d="M89 64 V91" stroke="currentColor" stroke-width="4"/>
+              </svg>
+              <b>FLUIDA</b><small>tekanan & gaya apung</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="topic-strip">
+          <div class="section-title">
+            <span class="eyebrow">PETA BELAJAR</span>
+            <h2>Materi Kelas XI</h2>
+            <p>Semua bab sudah tersedia di dalam sistem. Mulai dari vektor, lalu lanjutkan sesuai kebutuhanmu.</p>
+          </div>
+          <div class="topic-grid">
+            <button class="topic-tile featured" data-page="materials" data-chapter="vector"><span>01</span><b>VEKTOR</b><small>besar, arah, komponen, resultan</small></button>
+            <button class="topic-tile" data-page="materials" data-chapter="kinematics"><span>02</span><b>KINEMATIKA</b><small>gerak dan grafik</small></button>
+            <button class="topic-tile" data-page="materials" data-chapter="dynamics"><span>03</span><b>DINAMIKA</b><small>gaya dan hukum Newton</small></button>
+            <button class="topic-tile" data-page="materials" data-chapter="energy"><span>04</span><b>USAHA & ENERGI</b><small>kerja dan konservasi</small></button>
+            <button class="topic-tile" data-page="materials" data-chapter="momentum"><span>05</span><b>MOMENTUM & IMPULS</b><small>tumbukan dan perubahan momentum</small></button>
+            <button class="topic-tile" data-page="materials" data-chapter="waves"><span>06</span><b>GETARAN & GELOMBANG</b><small>osilasi dan gelombang</small></button>
+            <button class="topic-tile" data-page="materials" data-chapter="fluids"><span>07</span><b>FLUIDA</b><small>tekanan, Pascal, Archimedes</small></button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- PETUNJUK -->
+    <section class="page" id="page-guide">
+      <div class="page-scroll narrow">
+        <div class="page-heading lavender">
+          <span class="eyebrow">SEBELUM MULAI</span>
+          <h1>Petunjuk Penggunaan</h1>
+          <p>Anggap SPARK PHYSICS seperti buku digital: setiap menu adalah lembar yang dapat dibuka tanpa harus menggulir satu halaman panjang.</p>
+        </div>
+
+        <div class="guide-layout">
+          <div class="guide-illustration">
+            <div class="book-demo">
+              <div class="demo-page left">
+                <span>01</span><b>Materi</b><small>pilih bab</small>
+              </div>
+              <div class="demo-page right">
+                <span>→</span><b>Simulasi</b><small>atur variabel</small>
+              </div>
+              <div class="demo-cursor">⌁</div>
+            </div>
+          </div>
+          <div class="guide-steps">
+            <article><i>01</i><div><h3>Pilih lembar</h3><p>Gunakan navigasi di bagian atas untuk berpindah antar halaman. Tidak perlu membaca seluruh halaman dari atas sampai bawah.</p></div></article>
+            <article><i>02</i><div><h3>Buka bab materi</h3><p>Pada halaman Materi, klik judul bab di sebelah kiri. Isi materi akan berubah seperti membuka bab pada buku.</p></div></article>
+            <article><i>03</i><div><h3>Mainkan simulasi</h3><p>Geser slider, ubah variabel, lalu tekan tombol mulai. Visualisasi akan bergerak dan nilai fisika diperbarui secara real-time.</p></div></article>
+            <article><i>04</i><div><h3>Belajar lewat video</h3><p>Pilih video yang sesuai dengan submateri. Setelah itu kembali ke Materi atau Simulasi untuk memperkuat pemahaman.</p></div></article>
+            <article><i>05</i><div><h3>Uji pemahaman</h3><p>Latihan disusun per bab, masing-masing 15 soal. Setelah mengerjakan, lihat skor dan pembahasan soal.</p></div></article>
+          </div>
+        </div>
+
+        <div class="flow-note">
+          <span>ALUR BELAJAR</span>
+          <b>Materi → Video → Simulasi → Contoh Soal → Latihan → Pendampingan</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERI -->
+    <section class="page" id="page-materials">
+      <div class="materials-book">
+        <aside class="chapter-sidebar">
+          <div class="sidebar-head"><span>ISI BUKU</span><b>Fisika Kelas XI</b></div>
+          <div id="chapterList"></div>
+        </aside>
+        <article class="material-reader">
+          <div id="materialContent"></div>
+          <div class="reader-footer">
+            <button id="prevChapter" class="ghost-btn">← Bab sebelumnya</button>
+            <span id="chapterCounter">1 / 7</span>
+            <button id="nextChapter" class="primary-btn">Bab berikutnya →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SIMULASI -->
+    <section class="page" id="page-simulation">
+      <div class="page-scroll">
+        <div class="page-heading lavender">
+          <span class="eyebrow">VIRTUAL LAB</span>
+          <h1>Simulasi Interaktif</h1>
+          <p>Atur variabel seperti laboratorium virtual. Setiap bab mempunyai simulasi berbeda agar konsep dapat dilihat, bukan hanya dibaca.</p>
+        </div>
+        <div class="sim-layout">
+          <aside class="sim-sidebar">
+            <span class="eyebrow">PILIH SIMULASI</span>
+            <div id="simChapterList"></div>
+          </aside>
+          <section class="sim-stage">
+            <div class="sim-top">
+              <div><span id="simTitle">Vektor</span><small id="simSubtitle">Resultan dua vektor</small></div>
+              <button class="small-btn" id="simPlay">▶ Mulai</button>
+            </div>
+            <div class="sim-canvas" id="simCanvas"></div>
+            <div class="sim-controls" id="simControls"></div>
+            <div class="sim-readouts" id="simReadouts"></div>
+            <div class="sim-explain" id="simExplain"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="page" id="page-videos">
+      <div class="page-scroll">
+        <div class="page-heading lavender">
+          <span class="eyebrow">VIDEO PEMBELAJARAN</span>
+          <h1>Belajar dengan Penjelasan Visual</h1>
+          <p>Sepuluh topik video disusun mengikuti alur materi vektor. Video dapat dibuka langsung dari kartu pembelajaran.</p>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+        <div class="video-source-note">Catatan: video eksternal berasal dari YouTube. Jika suatu video berubah atau dihapus oleh pemiliknya, tombol pada kartu tetap dapat digunakan untuk mencari topik terkait di YouTube.</div>
+      </div>
+    </section>
+
+    <!-- LATIHAN -->
+    <section class="page" id="page-practice">
+      <div class="page-scroll">
+        <div class="page-heading lavender">
+          <span class="eyebrow">LATIHAN SOAL</span>
+          <h1>Uji Pemahamanmu</h1>
+          <p>Setiap bab memiliki 15 soal. Pilih bab, jawab soal, lalu lihat skor dan pembahasannya.</p>
+        </div>
+        <div class="practice-layout">
+          <aside class="practice-sidebar" id="practiceTabs"></aside>
+          <section class="quiz-panel">
+            <div class="quiz-head"><div><span id="quizChapter">VEKTOR</span><h2 id="quizProgress">Soal 1 dari 15</h2></div><div class="score-pill">Skor <b id="quizScore">0</b></div></div>
+            <div class="progress-track"><span id="quizProgressBar"></span></div>
+            <div id="quizQuestion"></div>
+            <div id="quizOptions" class="quiz-options"></div>
+            <div class="quiz-actions">
+              <button class="ghost-btn" id="quizPrev">← Sebelumnya</button>
+              <button class="primary-btn" id="quizNext">Berikutnya →</button>
+            </div>
+            <div id="quizResult" class="quiz-result hidden"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDAMPINGAN -->
+    <section class="page" id="page-mentoring">
+      <div class="page-scroll narrow">
+        <div class="page-heading lavender">
+          <span class="eyebrow">PENDAMPINGAN KELAS XI</span>
+          <h1>Belajar Tidak Harus Sendiri</h1>
+          <p>Gunakan SPARK PHYSICS sebagai ruang belajar mandiri, lalu gunakan pendampingan untuk membahas bagian yang masih membingungkan.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><span>01</span><h3>Pertemuan Belajar</h3><p>Pembelajaran terarah dengan fokus konsep, contoh, dan latihan.</p></article>
+          <article class="service-card"><span>02</span><h3>Materi Lengkap</h3><p>Materi kelas XI dilengkapi rangkuman, persamaan, ilustrasi, dan aplikasi.</p></article>
+          <article class="service-card"><span>03</span><h3>Latihan & Pembahasan</h3><p>Latihan per bab dengan 15 soal dan pembahasan untuk menguatkan konsep.</p></article>
+          <article class="service-card"><span>04</span><h3>Pendampingan Kelas</h3><p>Tanya jawab dan arahan belajar untuk membantu memahami materi yang sulit.</p></article>
+        </div>
+        <div class="wa-card">
+          <div class="wa-icon">WA</div>
+          <div><span class="eyebrow">SALURAN WHATSAPP</span><h2>Ikuti saluran SPARK PHYSICS</h2><p>Dapatkan informasi pembelajaran, materi, dan update kegiatan melalui saluran WhatsApp.</p></div>
+          <a class="primary-btn" href="https://whatsapp.com/channel/0029Vb94gli4NVinxjnpCh3z" target="_blank" rel="noopener">Ikuti Saluran →</a>
+        </div>
+      </div>
+    </section>
+  <section class="page" id="page-store"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">SPARK STORE</span><h1>Temukan bahan bacaanmu.</h1><p>Katalog contoh modul digital Fisika XI. Pilih bab atau submateri sesuai kebutuhan.</p></div><div class="shop-wrap"><div class="shop-filter"><input id="shopSearch" placeholder="Cari materi atau submateri" aria-label="Cari materi"><select id="shopFilter" aria-label="Filter bab"><option value="all">Semua bab</option></select><button class="ghost-btn" data-page="cart">Lihat keranjang →</button></div><div id="shopGrid" class="shop-grid"></div></div></div></section>
+<section class="page" id="page-tutoring"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">SPARK ACADEMY • ONLINE</span><h1>Belajar bersama tutor.</h1><p>Paket usulan kelas online melalui Zoom, 60 menit per pertemuan. Jadwal disepakati bersama tutor.</p></div><div class="shop-wrap"><div id="tutorGrid" class="shop-grid"></div><div class="shop-panel"><h2>Kalkulator paket Academy</h2><div class="metric-grid"><label>Jenis kelas<select id="acType"><option value="40000">Private</option><option value="30000">Duo</option><option value="20000">Group (rencana)</option></select></label><label>Durasi<select id="acDuration"><option>60</option><option>90</option><option>120</option></select></label><label>Paket<select id="acMonths"><option value="0">Satuan</option><option value="1">1 bulan</option><option value="2">2 bulan</option><option value="3">3 bulan</option><option value="6">6 bulan</option></select></label><label>Frekuensi per minggu<select id="acFreq"><option>1</option><option>2</option><option>3</option></select></label></div><h2 id="acPrice"></h2><p id="acDetails"></p><label>Usulan tanggal<input type="date" id="acDate"></label><button class="primary-btn" id="acBook">Simpan booking demo</button><p id="acStatus" role="status"></p></div><div class="shop-panel"><h2>Alur pendaftaran</h2><p>Pilih paket → Isi data peserta → Pilih metode pembayaran → Konfirmasi admin (belum terhubung).</p></div></div></div></section>
+<section class="page" id="page-cart"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">CHECKOUT • DEMO</span><h1>Keranjang belanja</h1><p>Simulasi pemesanan. Tidak ada uang yang ditagih atau data yang dikirim. Gunakan data contoh.</p></div><div class="shop-wrap checkout-grid"><div class="shop-panel"><h2>Pesanan Anda</h2><div id="cartItems"></div><p>Potongan paket: <b id="cartSavings"></b></p><h2>Total: <span id="cartTotal"></span></h2><button class="ghost-btn" data-page="store">Lanjut belanja</button></div><form id="shopCheckout" class="shop-panel"><h2>Data pembeli</h2><label>Nama contoh<input name="buyer" required maxlength="100"></label><label>Email contoh<input name="email" type="email" required></label><label>Nomor WhatsApp contoh (opsional)<input name="phone" type="tel" pattern="[+0-9 ()-]{8,20}"></label><label>Alamat pembeli (opsional)<textarea name="address" maxlength="500"></textarea></label><label>Metode pembayaran<select name="payment" required><option value="">Pilih metode</option><option>Transfer bank</option><option>QRIS</option><option>DANA</option><option>GoPay</option><option>OVO</option></select></label><label>Catatan / jadwal bimbel (opsional)<textarea name="notes" maxlength="500"></textarea></label><button class="primary-btn" id="checkoutBtn">Buat pesanan demo</button><div id="shopReceipt" role="status"></div></form></div></div></section><section class="page" id="page-account"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">IDENTITY CENTER</span><h1>Satu akun, empat workspace.</h1><p>Pratinjau login dan registrasi. Tidak ada autentikasi nyata; jangan masukkan password atau identitas asli.</p></div><div class="shop-wrap"><div class="shop-panel"><h2>Login / Registrasi demo</h2><label>Nama contoh<input id="demoName" value="Pelajar SPARK" maxlength="40"></label><button class="primary-btn" id="demoLogin">Masuk sebagai Student demo</button><button class="ghost-btn" id="demoRegister">Registrasi Student demo</button><p id="accountStatus" role="status"></p></div><h2>Jelajahi workspace contoh</h2><div class="shop-grid"><article class="shop-panel"><span class="eyebrow">Student</span><h2>SPARK MySpace</h2><p>Pratinjau publik, bukan hak akses staf.</p><button class="primary-btn" data-page="student">Buka demo Student →</button></article><article class="shop-panel"><span class="eyebrow">Tutor</span><h2>SPARK Teaching Studio</h2><p>Pratinjau publik, bukan hak akses staf.</p><button class="primary-btn" data-page="tutor">Buka demo Tutor →</button></article><article class="shop-panel"><span class="eyebrow">Admin</span><h2>SPARK Business Center</h2><p>Pratinjau publik, bukan hak akses staf.</p><button class="primary-btn" data-page="admin">Buka demo Admin →</button></article><article class="shop-panel"><span class="eyebrow">Owner</span><h2>SPARK Executive Center</h2><p>Pratinjau publik, bukan hak akses staf.</p><button class="primary-btn" data-page="owner">Buka demo Owner →</button></article></div></div></div></section><section class="page" id="page-student"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">STUDENT WORKSPACE · DEMO</span><h1>SPARK MySpace</h1><p>Data sintetis dan aktivitas lokal. Bukan dashboard produksi.</p></div><div class="workspace"><aside class="workspace-menu"><button class="ghost-btn" data-page="account">← Ganti workspace demo</button><button class="work-tab" data-role="student" data-module="Materi">Materi</button><button class="work-tab" data-role="student" data-module="Simulasi">Simulasi</button><button class="work-tab" data-role="student" data-module="Video">Video</button><button class="work-tab" data-role="student" data-module="Asesmen">Asesmen</button><button class="work-tab" data-role="student" data-module="My Library">My Library</button><button class="work-tab" data-role="student" data-module="Pesanan">Pesanan</button><button class="work-tab" data-role="student" data-module="Jadwal">Jadwal</button><button class="work-tab" data-role="student" data-module="LabBook">LabBook</button><button class="work-tab" data-role="student" data-module="Refleksi">Refleksi</button><button class="work-tab" data-role="student" data-module="Pengayaan">Pengayaan</button><button class="work-tab" data-role="student" data-module="Remedial">Remedial</button><button class="work-tab" data-role="student" data-module="XP & Achievement">XP & Achievement</button></aside><div class="workspace-main"><div class="metric-grid" id="metrics-student"></div><div class="shop-panel" id="work-student"><h2>Selamat datang</h2><p>Pilih menu di samping untuk menjelajahi modul.</p></div></div></div></div></section><section class="page" id="page-tutor"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">TUTOR WORKSPACE · DEMO</span><h1>SPARK Teaching Studio</h1><p>Data sintetis dan aktivitas lokal. Bukan dashboard produksi.</p></div><div class="workspace"><aside class="workspace-menu"><button class="ghost-btn" data-page="account">← Ganti workspace demo</button><button class="work-tab" data-role="tutor" data-module="Siswa">Siswa</button><button class="work-tab" data-role="tutor" data-module="Kelas">Kelas</button><button class="work-tab" data-role="tutor" data-module="Jadwal">Jadwal</button><button class="work-tab" data-role="tutor" data-module="Lesson Planner">Lesson Planner</button><button class="work-tab" data-role="tutor" data-module="Bank Soal">Bank Soal</button><button class="work-tab" data-role="tutor" data-module="Gradebook">Gradebook</button><button class="work-tab" data-role="tutor" data-module="Presensi">Presensi</button><button class="work-tab" data-role="tutor" data-module="Tugas">Tugas</button><button class="work-tab" data-role="tutor" data-module="Laporan">Laporan</button><button class="work-tab" data-role="tutor" data-module="Honorarium">Honorarium</button></aside><div class="workspace-main"><div class="metric-grid" id="metrics-tutor"></div><div class="shop-panel" id="work-tutor"><h2>Selamat datang</h2><p>Pilih menu di samping untuk menjelajahi modul.</p></div></div></div></div></section><section class="page" id="page-admin"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">ADMIN WORKSPACE · DEMO</span><h1>SPARK Business Center</h1><p>Data sintetis dan aktivitas lokal. Bukan dashboard produksi.</p></div><div class="workspace"><aside class="workspace-menu"><button class="ghost-btn" data-page="account">← Ganti workspace demo</button><button class="work-tab" data-role="admin" data-module="Produk">Produk</button><button class="work-tab" data-role="admin" data-module="Pesanan">Pesanan</button><button class="work-tab" data-role="admin" data-module="Pembayaran">Pembayaran</button><button class="work-tab" data-role="admin" data-module="Refund">Refund</button><button class="work-tab" data-role="admin" data-module="Voucher">Voucher</button><button class="work-tab" data-role="admin" data-module="Pengguna">Pengguna</button><button class="work-tab" data-role="admin" data-module="Tutor">Tutor</button><button class="work-tab" data-role="admin" data-module="CMS">CMS</button><button class="work-tab" data-role="admin" data-module="Keuangan">Keuangan</button><button class="work-tab" data-role="admin" data-module="Support">Support</button><button class="work-tab" data-role="admin" data-module="Audit">Audit</button></aside><div class="workspace-main"><div class="metric-grid" id="metrics-admin"></div><div class="shop-panel" id="work-admin"><h2>Selamat datang</h2><p>Pilih menu di samping untuk menjelajahi modul.</p></div></div></div></div></section><section class="page" id="page-owner"><div class="page-scroll"><div class="page-heading"><span class="eyebrow">OWNER WORKSPACE · DEMO</span><h1>SPARK Executive Center</h1><p>Data sintetis dan aktivitas lokal. Bukan dashboard produksi.</p></div><div class="workspace"><aside class="workspace-menu"><button class="ghost-btn" data-page="account">← Ganti workspace demo</button><button class="work-tab" data-role="owner" data-module="Pendapatan">Pendapatan</button><button class="work-tab" data-role="owner" data-module="Arus Kas">Arus Kas</button><button class="work-tab" data-role="owner" data-module="Anggaran">Anggaran</button><button class="work-tab" data-role="owner" data-module="Forecast">Forecast</button><button class="work-tab" data-role="owner" data-module="Harga">Harga</button><button class="work-tab" data-role="owner" data-module="Portofolio">Portofolio</button><button class="work-tab" data-role="owner" data-module="KPI">KPI</button><button class="work-tab" data-role="owner" data-module="OKR">OKR</button><button class="work-tab" data-role="owner" data-module="Risiko">Risiko</button><button class="work-tab" data-role="owner" data-module="Persetujuan">Persetujuan</button><button class="work-tab" data-role="owner" data-module="Governance">Governance</button></aside><div class="workspace-main"><div class="metric-grid" id="metrics-owner"></div><div class="shop-panel" id="work-owner"><h2>Selamat datang</h2><p>Pilih menu di samping untuk menjelajahi modul.</p></div></div></div></div></section></main>
+
+  <div class="toast" id="toast"></div>
+</div>
+<button id="sparkyToggle" aria-label="Buka SPARKY">✦ SPARKY</button><aside id="sparkyPanel" hidden><h2>SPARKY Basic</h2><p>Panduan navigasi, bukan AI generatif.</p><div id="sparkyLinks"></div><button id="sparkyClose" class="ghost-btn">Tutup</button></aside><script src="script.js"></script><script src="workspace.js"></script>
+</body>
+</html>
